@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artwork Gallery</title>
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      margin: 0;
+      font-family: "Georgia", serif;
+      background-color: #f5f5f5;
+    }
+    header {
+      background-color: #222;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      color: #ffcc00;
+      margin: 0;
+      font-size: 2.8em;
+    }
+    nav {
+      background-color: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    main {
+      padding: 20px;
+      max-width: 1100px;
+      margin: 20px auto;
+    }
+    .intro {
+      background-color: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+  </style>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🎨 World of Art</h1>
+  </header>
+
+  <nav>
+    <a href="#intro">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#artists">Artists</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- Inline CSS Example -->
+    <section id="intro" class="intro">
+      <h2 style="color: darkblue; text-align: center;">Welcome to the World of Creativity</h2>
+      <p style="font-size: 18px; line-height: 1.6; color: #444;">
+        Art is the <strong>voice of emotions</strong>.  
+        From canvas paintings to digital masterpieces, each creation tells a story.  
+        This gallery showcases timeless artworks and celebrates the imagination of great artists.
+      </p>
+    </section>
+
+    <!-- Artwork Gallery -->
+    <section id="gallery" class="gallery">
+      <h2>Artwork Gallery</h2>
+
+      <div class="art-card">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Abstract Art">
+        <h3>Abstract Waves</h3>
+        <p>A colorful painting with bold strokes and vibrant tones.</p>
+      </div>
+
+      <div class="art-card">
+        <img src="https://images.unsplash.com/photo-1535905557558-afc4877a26fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Stone Sculpture">
+        <h3>Stone Sculpture</h3>
+        <p>An elegant sculpture carved from white marble, symbolizing harmony.</p>
+      </div>
+
+      <div class="art-card">
+        <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Digital Art">
+        <h3>Digital Dream</h3>
+        <p>A futuristic artwork blending technology and imagination.</p>
+      </div>
+
+      <div class="art-card">
+        <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern Art">
+        <h3>Modern Expression</h3>
+        <p>A modern art piece representing freedom and movement.</p>
+      </div>
+
+      <div class="art-card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Landscape">
+        <h3>Nature’s Canvas</h3>
+        <p>A peaceful landscape painting full of greenery and life.</p>
+      </div>
+
+      <div class="art-card">
+        <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Classic Art">
+        <h3>Classical Beauty</h3>
+        <p>An oil painting inspired by European renaissance style.</p>
+      </div>
+    </section>
+
+    <!-- Featured Artist -->
+    <section id="artists" class="intro">
+      <h2 style="color: darkgreen; text-align: center;">Featured Artist of the Month</h2>
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Artist Portrait" style="display:block; margin:20px auto; border-radius:50%; width:200px; height:200px; object-fit:cover;">
+      <p style="text-align:center; font-size: 18px; color:#555;">
+        Meet <strong>Amelia Rivers</strong>, a contemporary painter whose works combine surrealism with emotional depth.  
+        Her art has been exhibited in galleries worldwide and continues to inspire young creators.
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h2>Contact the Gallery</h2>
+      <p>Email: <a href="mailto:artlover@example.com">artlover@example.com</a></p>
+      <p>Follow us on Instagram: <a href="https://instagram.com" target="_blank">@worldofart</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Artwork World | Designed with Love 🎨</p>
+  </footer>
+</body>
+</html>
